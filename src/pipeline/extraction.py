@@ -37,8 +37,8 @@ class Extraction:
                     
                     try:
                         extracted_output = chain.invoke({
-                            "query": journal_text,
-                            "format_instructions": parser.get_format_instructions()
+                            "query": journal_text
+                            # "format_instructions": parser.get_format_instructions()
                         })
                         extracted_output.journal_id=journal_id
                         extracted_results.append(extracted_output.model_dump())

@@ -63,3 +63,6 @@ class LLM:
 #     op = model.invoke({"query":query})
 #     with open('data/extracted_gold.jsonl','w')as f:
 #         f.write(op.model_dump_json(indent=2))
+
+
+
